@@ -1,7 +1,7 @@
 module github.com/alice52/awesome/web/go-zero
 
 // https://github.com/feihua/zero-admin/blob/master/README.md
-go 1.20
+go 1.25.0
 
 require github.com/zeromicro/go-zero v1.6.1
 
@@ -43,7 +43,7 @@ require (
 	go.uber.org/automaxprocs v1.5.3 // indirect
 	golang.org/x/net v0.19.0 // indirect
 	golang.org/x/sys v0.15.0 // indirect
-	golang.org/x/text v0.14.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 	google.golang.org/genproto/googleapis/api v0.0.0-20231016165738-49dd2c1f3d0b // indirect
 	google.golang.org/genproto/googleapis/rpc v0.0.0-20231016165738-49dd2c1f3d0b // indirect
 	google.golang.org/grpc v1.60.0 // indirect
